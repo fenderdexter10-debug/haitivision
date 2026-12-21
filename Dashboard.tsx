@@ -1,8 +1,8 @@
 import { Aperture, Clapperboard, Image as ImageIcon, Video, type LucideIcon } from 'lucide-react'
-import { useApp } from '../store'
-import { demoArt } from '../services/ai'
-import { Button, Card, Empty } from '../components/ui'
-import type { Page } from '../types'
+import { useApp } from './store'
+import { demoArt } from './ai'
+import { Button, Card, Empty } from './ui'
+import type { Page } from './types'
 
 const TOOLS: { p: Page; t: string; d: string; i: LucideIcon }[] = [
   { p: 'image', t: 'Image Studio', d: 'Turn a prompt or a photo into a still', i: ImageIcon },

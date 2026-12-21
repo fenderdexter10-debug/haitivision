@@ -4,7 +4,7 @@
 // Mission 1 : `demoProvider` (aucune API, aucun coût).
 // Plus tard : créer un `realProvider` qui respecte AIProvider, puis changer la dernière ligne.
 // ─────────────────────────────────────────────────────────────
-import type { ImageRequest, Scene, StoryboardRequest, VideoRequest } from '../types'
+import type { ImageRequest, Scene, StoryboardRequest, VideoRequest } from './types'
 
 export interface AIProvider {
   name: string

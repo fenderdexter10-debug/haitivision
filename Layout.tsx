@@ -3,8 +3,8 @@ import {
   Aperture, Clapperboard, Folder, Image as ImageIcon, LayoutDashboard, Menu,
   Settings, Video, X, Aperture as Logo, type LucideIcon,
 } from 'lucide-react'
-import { useApp } from '../store'
-import type { Page } from '../types'
+import { useApp } from './store'
+import type { Page } from './types'
 
 export const NAV: { id: Page; label: string; icon: LucideIcon }[] = [
   { id: 'dashboard', label: 'Dashboard', icon: LayoutDashboard },

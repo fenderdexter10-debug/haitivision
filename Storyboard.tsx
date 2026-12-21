@@ -1,9 +1,9 @@
 import { useState } from 'react'
 import { Check, Clapperboard } from 'lucide-react'
-import { ai } from '../services/ai'
-import { useApp } from '../store'
-import type { Scene } from '../types'
-import { Button, Card, Label, PageHeader, Segmented, Skeletons } from '../components/ui'
+import { ai } from './ai'
+import { useApp } from './store'
+import type { Scene } from './types'
+import { Button, Card, Label, PageHeader, Segmented, Skeletons } from './ui'
 
 export default function Storyboard() {
   const { add, go } = useApp()
