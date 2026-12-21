@@ -1,8 +1,8 @@
-import { demoArt } from '../services/ai'
-import { useApp } from '../store'
-import { Button, PageHeader } from '../components/ui'
-import { MotionPlayer } from '../components/MotionPlayer'
-import { MOTIONS } from '../data/options'
+import { demoArt } from './ai'
+import { useApp } from './store'
+import { Button, PageHeader } from './ui'
+import { MotionPlayer } from './MotionPlayer'
+import { MOTIONS } from './options'
 
 const SAMPLE = demoArt('camera-sample', '16:9')
 

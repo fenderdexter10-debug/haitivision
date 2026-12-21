@@ -1,9 +1,9 @@
 import { useState } from 'react'
 import { Heart, Trash2, X } from 'lucide-react'
-import { useApp } from '../store'
-import type { Creation } from '../types'
-import { Button, Empty, PageHeader, Segmented } from '../components/ui'
-import { MotionPlayer } from '../components/MotionPlayer'
+import { useApp } from './store'
+import type { Creation } from './types'
+import { Button, Empty, PageHeader, Segmented } from './ui'
+import { MotionPlayer } from './MotionPlayer'
 
 const FILTERS = [
   { v: 'all', l: 'All' }, { v: 'image', l: 'Images' }, { v: 'video', l: 'Videos' },

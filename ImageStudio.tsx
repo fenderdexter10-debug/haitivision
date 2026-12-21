@@ -1,9 +1,9 @@
 import { useState } from 'react'
 import { Download, Sparkles, Video } from 'lucide-react'
-import { ai } from '../services/ai'
-import { useApp } from '../store'
-import { Button, Card, Label, PageHeader, Segmented, Skeletons, Upload } from '../components/ui'
-import { FORMAT_OPTIONS, IDEAS } from '../data/options'
+import { ai } from './ai'
+import { useApp } from './store'
+import { Button, Card, Label, PageHeader, Segmented, Skeletons, Upload } from './ui'
+import { FORMAT_OPTIONS, IDEAS } from './options'
 
 export default function ImageStudio() {
   const { add, go, settings, setSource } = useApp()

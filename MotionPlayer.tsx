@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Pause, Play, RotateCcw } from 'lucide-react'
-import { MOTIONS } from '../data/options'
+import { MOTIONS } from './options'
 
 /** Lecteur de démonstration : applique un mouvement de caméra à une image.
  *  Quand un vrai moteur vidéo sera branché, ce composant lira simplement un fichier <video>. */

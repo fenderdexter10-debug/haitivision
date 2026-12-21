@@ -1,8 +1,8 @@
 import { useState } from 'react'
-import { ai } from '../services/ai'
-import { useApp } from '../store'
-import { Button, Card, Label, PageHeader, Segmented } from '../components/ui'
-import { FORMAT_OPTIONS } from '../data/options'
+import { ai } from './ai'
+import { useApp } from './store'
+import { Button, Card, Label, PageHeader, Segmented } from './ui'
+import { FORMAT_OPTIONS } from './options'
 
 export default function Settings() {
   const { settings, setSettings, items, clear } = useApp()

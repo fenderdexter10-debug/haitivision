@@ -1,10 +1,10 @@
 import { useState } from 'react'
 import { Video } from 'lucide-react'
-import { ai } from '../services/ai'
-import { useApp } from '../store'
-import { Button, Card, Label, PageHeader, Segmented, Upload } from '../components/ui'
-import { MotionPlayer } from '../components/MotionPlayer'
-import { DURATION_OPTIONS, FORMAT_OPTIONS, MOTIONS } from '../data/options'
+import { ai } from './ai'
+import { useApp } from './store'
+import { Button, Card, Label, PageHeader, Segmented, Upload } from './ui'
+import { MotionPlayer } from './MotionPlayer'
+import { DURATION_OPTIONS, FORMAT_OPTIONS, MOTIONS } from './options'
 
 interface Result { poster: string; motion: string; duration: number; format: string }
 

@@ -1,6 +1,6 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react'
 import type { Creation, Page } from './types'
-import { uid } from './services/ai'
+import { uid } from './ai'
 
 export const PAGES: Page[] = ['dashboard', 'image', 'video', 'storyboard', 'camera', 'creations', 'settings']
 export interface Settings { animations: boolean; format: string }

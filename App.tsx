@@ -1,14 +1,14 @@
 import type { ComponentType } from 'react'
 import type { Page } from './types'
 import { useApp } from './store'
-import { Layout } from './components/Layout'
-import Dashboard from './pages/Dashboard'
-import ImageStudio from './pages/ImageStudio'
-import VideoStudio from './pages/VideoStudio'
-import Storyboard from './pages/Storyboard'
-import CameraMotion from './pages/CameraMotion'
-import MyCreations from './pages/MyCreations'
-import Settings from './pages/Settings'
+import { Layout } from './Layout'
+import Dashboard from './Dashboard'
+import ImageStudio from './ImageStudio'
+import VideoStudio from './VideoStudio'
+import Storyboard from './Storyboard'
+import CameraMotion from './CameraMotion'
+import MyCreations from './MyCreations'
+import Settings from './Settings'
 
 const VIEWS: Record<Page, ComponentType> = {
   dashboard: Dashboard, image: ImageStudio, video: VideoStudio, storyboard: Storyboard,
